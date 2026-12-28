@@ -24,5 +24,5 @@
 *Coming soon! I'm currently working on building my project portfolio.*
 
 ### 📫 Connect With Me
-- GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
-- LinkedIn: [Add your LinkedIn URL here]
+- GitHub: [Your GitHub Profile](https://github.com/lekya-codes)
+
